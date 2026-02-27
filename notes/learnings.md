@@ -1,0 +1,4 @@
+- Systems Manager replaces SSH in production environments
+- IAM Roles are preferred over access keys
+- Run Command provides auditing and logs
+- Always terminate unused resources
